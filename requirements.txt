@@ -1,0 +1,10 @@
+google-generativeai
+opencv-python
+requests
+python-dotenv
+tqdm
+openai-whisper
+torch
+gradio
+fpdf2
+ffmpeg-python
